@@ -1,8 +1,11 @@
 Welcome to the MOTHe-GUI wiki!
+Download/clone this repository (MOTHe-GUI) to your computer before proceeding with the installations.
+
+Please follow below steps (for your respective operating system) to install anaconda and set-up the environment before running MOTHe.
 
 # INSTALLATIONS AND PREREQUISITES
 
-## INSTALLING ANACONDA FOR LINUX (DEBIAN DISTIBUTIONS)
+## INSTALLING ANACONDA FOR LINUX (DEBIAN DISTRIBUTIONS)
 
 1. Execute the following command in the terminal
 
@@ -12,32 +15,35 @@ Welcome to the MOTHe-GUI wiki!
 
 *__https://www.anaconda.com/products/individual#linux__*
 
-3. Execute the following command in the terminal to install the python3 anaconda distribution
+3. Execute the following command in the terminal to install the python3 anaconda distribution (replace filename with the file you downloaded)
 
 `$ bash ~/Downloads/Anaconda3-2020.02-Linux-x86_64.sh`
 
-4. Press positive responses for all options(Ex: yes/OK)
+4. Press positive responses for all options(Eg: Yes/OK)
 
-5. exit the terminal. Open a new terminal and execute the following command
+5. Exit the terminal. Open a new terminal and execute the following command
 
 `$ source .bashrc`
 
-## Setting up the environment (Linux/Windows/Mac)
+Now follow the below steps to set-up the environment-
 
-1. Open the terminal/anaconda shell in windows. Install python3.6 if it does not exist in the anaconda environment. 
- You can check the python version by running- 
+### Setting up the environment (Linux)
+
+1. Open the terminal. Install python3.6 if it does not exist in the anaconda environment. 
+You can check the python version by running- 
  
-   `$ python --version`
+`$ python --version`
    
- We need python 3.6 to run the MOTHe app, so if your current version is any other version (eg. >3.6 or < 3.6), execute the following command to install python 3.6
+We need python 3.6 to run the MOTHe app, so if your current version is any other version (eg. >3.6 or < 3.6), execute the following command to install python 3.6
 
 `$ conda install python=3.6`
 
 2. Create a virtual environment in anaconda with python3.6. Execute the following command in the terminal
 
 `$ conda create -n mothe python=3.6 anaconda`
+In above command "mothe" is the name of the virtual environment, you can keep any name of your choice for the virtual environment.
 
-3. Activate the virtual environment. If the name of the virtual environment is 'mothe', Execute the following command in the terminal. Replace mothe with the name of your environment if it is not mothe
+3. Activate the virtual environment. If the name of the virtual environment is 'mothe', Execute the following command in the terminal. Replace 'mothe' with the name of your environment if it is different.
 
 `$ conda activate mothe`
 
@@ -49,6 +55,13 @@ Welcome to the MOTHe-GUI wiki!
 
 `$  conda install -c anaconda pip `
 
-6. Use the requirement.txt file to install all teh modules required by mothe
+6. Now move to MOTHe-GUI repository
+
+`$ cd <path to MOTHe-GUI repo>
+
+7. Use the *requirement.txt* file to install all the modules required by MOTHe
 
 `$ pip install -r requirement.txt`
+
+You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
+
