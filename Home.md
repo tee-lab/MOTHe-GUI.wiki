@@ -1,7 +1,7 @@
 Welcome to the MOTHe-GUI wiki!
 Download/clone this repository (MOTHe-GUI) to your computer before proceeding with the installations.
 
-Please follow below steps (for your respective operating system) to install anaconda and set-up the environment before running MOTHe.
+Please follow the below steps (for your respective operating system) to install anaconda and set-up the environment before running MOTHe.
 
 # INSTALLATIONS AND PREREQUISITES
 
@@ -64,4 +64,69 @@ In above command "mothe" is the name of the virtual environment, you can keep an
 `$ pip install -r requirement.txt`
 
 You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
+You can now proceed to running MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
+
+
+
+## INSTALLING ANACONDA FOR WINDOWS/MAC
+
+1. Download the Anaconda individual data science toolkit from the link provided below by clicking the DOWNLOAD button. We need Anaconda version 4.6 for this application to work. So, even if you have already an existing version > 4.6, downgrade it to Anaconda 4.6
+
+*__https://www.anaconda.com/products/individual#windows__*
+
+2. Go to the downloads folder where the anaconda installer is downloaded and double click on the installer. If there is some error, disable any antiviruses that may be running in the background.
+
+3. Click on the "NEXT" button after the installer opens up. Next, click on the "I AGREE" button to acknowledge the terms and conditions.
+
+4. Click on the "JUST ME" install option. Select a destination folder that does not contain any spaces or Unicode characters. Also, make sure to install without admin privileges since its just an individual user install. **Do not add anaconda to the path variables**. Instead, it can be launched from the Start menu. 
+Choose the "Register anaconda3 as my default python".
+
+5. Click the install button and finish the installation.
+
+6. Run the anaconda shell from Start menu and type below command
+
+conda config --set auto_update_conda false
+
+Now run the below steps in the conda shell to create anaconda environment
+
+### Setting up the environment (Windows/Mac)
+
+1. Open the anaconda shell if not done already. Install python3.6 if it does not exist in the anaconda environment. 
+You can check the python version by running- 
+ 
+`$ python --version`
+   
+We need python 3.6 to run the MOTHe app, so if your current version is any other version (eg. >3.6 or < 3.6), execute the following command to install python 3.6
+
+`$ conda install python=3.6`
+
+2. Create a virtual environment in anaconda with python3.6. Execute the following command in the terminal
+
+`$ conda create -n mothe python=3.6 anaconda`
+
+In above command "mothe" is the name of the virtual environment, you can keep any name of your choice for the virtual environment.
+
+3. Activate the virtual environment. If the name of the virtual environment is 'mothe', Execute the following command in the terminal. Replace 'mothe' with the name of your environment if it is different.
+
+`$ conda activate mothe`
+
+4. Install the tkinter graphical module by executing the following command
+
+`$  conda install -c anaconda tk `
+
+5. Install the pip package manager from the conda repository by executing the following command
+
+`$  conda install -c anaconda pip `
+
+6. Now move to MOTHe-GUI repository
+
+`$ cd <path to MOTHe-GUI repo>
+
+7. Use the *requirement.txt* file to install all the modules required by MOTHe
+
+`$ pip install -r requirement.txt`
+
+You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
+You can now proceed to running MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
+
 
