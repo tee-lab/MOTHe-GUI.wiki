@@ -70,9 +70,11 @@ You can now proceed to run MOTHe GUI by following the instructions given on MOTH
 
 ## INSTALLING ANACONDA FOR WINDOWS/MAC
 
-1. Download the Anaconda individual data science toolkit from the link provided below by clicking the DOWNLOAD button. We need Anaconda version 4.6 for this application to work. So, even if you have already an existing version > 4.6, downgrade it to Anaconda 4.6
+1. Download the Anaconda individual data science toolkit from the link provided below by clicking the DOWNLOAD button. We need python version 3.6 for MOTHe to run therefore we recommend downloading Anaconda version 5.2.0 which supports python 3.6. So, even if you have already an existing version other than 5.2, download anaconda 5.2.0 from this link
 
-*__https://www.anaconda.com/products/individual#windows__*
+*__https://repo.anaconda.com/archive/__*
+
+Select Anaconda 5.2.0 for windows and download it.
 
 2. Go to the downloads folder where the anaconda installer is downloaded and double click on the installer. If there is some error, disable any antiviruses that may be running in the background.
 
