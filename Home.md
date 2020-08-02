@@ -57,14 +57,14 @@ In above command "mothe" is the name of the virtual environment, you can keep an
 
 6. Now move to MOTHe-GUI repository
 
-`$ cd <path to MOTHe-GUI repo>
+`$ cd <path to MOTHe-GUI repo>`
 
 7. Use the *requirement.txt* file to install all the modules required by MOTHe
 
 `$ pip install -r requirement.txt`
 
 You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
-You can now proceed to running MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
+You can now proceed to run MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
 
 
 
@@ -85,7 +85,7 @@ Choose the "Register anaconda3 as my default python".
 
 6. Run the anaconda shell from Start menu and type below command
 
-conda config --set auto_update_conda false
+`$ conda config --set auto_update_conda false`
 
 Now run the below steps in the conda shell to create anaconda environment
 
@@ -120,13 +120,13 @@ In above command "mothe" is the name of the virtual environment, you can keep an
 
 6. Now move to MOTHe-GUI repository
 
-`$ cd <path to MOTHe-GUI repo>
+`$ cd <path to MOTHe-GUI repo>`
 
 7. Use the *requirement.txt* file to install all the modules required by MOTHe
 
 `$ pip install -r requirement.txt`
 
 You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
-You can now proceed to running MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
+You can now proceed to run MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
 
 
