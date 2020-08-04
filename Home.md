@@ -99,7 +99,7 @@ Now run the below steps in the conda shell to create anaconda environment
 
 In above command "mothe" is the name of the virtual environment, you can keep any name of your choice for the virtual environment.
 
-** Don't upgrade the anaconda version before you have created this virtual environment **
+__Don't upgrade the anaconda version before you have created this virtual environment__
 
 3. Activate the virtual environment. If the name of the virtual environment is 'mothe', Execute the following command in the terminal. Replace 'mothe' with the name of your environment if it is different.
 
