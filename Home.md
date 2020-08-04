@@ -74,7 +74,8 @@ You can now proceed to run MOTHe GUI by following the instructions given on MOTH
 
 </details>
 
-## INSTALLING ANACONDA FOR WINDOWS/MAC
+<details>
+<summary> ## INSTALLING ANACONDA FOR WINDOWS/MAC </summary>
 
 1. Download the Anaconda individual data science toolkit from the link provided below by clicking the DOWNLOAD button. We need python version 3.6 for MOTHe to run therefore we recommend downloading Anaconda version 5.2.0 which supports python 3.6. So, even if you have already an existing version other than 5.2, download anaconda 5.2.0 from this link
 
@@ -126,10 +127,12 @@ __Don't upgrade the anaconda version before you have created this virtual enviro
 You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
 You can now proceed to run MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
 
+</details>
 
 If you face any issues/warnings during installation, please check below section for known issues and their solutions-
 
-## FAQs/Troubleshooting
+<details>
+<summary> ## FAQs/Troubleshooting </summary>
 
 1. Warning during `$ pip install -r requirement.txt`
 
@@ -155,4 +158,4 @@ If there is still an error while installing python 3.6, then follow these steps:
 and then continue with the next steps.
 
 
-
+</details>
