@@ -142,7 +142,7 @@ If you are not able to create a virtual env with python 3.6, try installing pyth
 
 If there is still an error while installing python 3.6, then follow these steps:
 
-`$ conda create venv`
+`$ conda create -n venv anaconda`
 
 `$ conda activate venv`
 
