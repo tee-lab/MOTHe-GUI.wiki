@@ -3,7 +3,9 @@
 Download/clone this repository (MOTHe-GUI) to your computer before proceeding with the installations. See the below screenshot.
 On the main page of this repository, there is green colored button "code", press this button and then click "download zip". Once downloaded unzip this folder.
 
-**screenshot**
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/Download_repo.png">
+<br>
 
 
 Please follow the below steps (for your respective operating system) to install anaconda and set-up the environment before running MOTHe.
