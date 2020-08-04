@@ -11,7 +11,7 @@ Please follow the below steps (for your respective operating system) to install 
 # INSTALLATIONS AND PREREQUISITES
 
 <details>
-<summary>## INSTALLING ANACONDA FOR LINUX (DEBIAN DISTRIBUTIONS)</summary>
+<summary> INSTALLING ANACONDA FOR LINUX (DEBIAN DISTRIBUTIONS)</summary>
 
 1. Execute the following command in the terminal
 
@@ -75,7 +75,7 @@ You can now proceed to run MOTHe GUI by following the instructions given on MOTH
 </details>
 
 <details>
-<summary> ## INSTALLING ANACONDA FOR WINDOWS/MAC </summary>
+<summary> INSTALLING ANACONDA FOR WINDOWS/MAC </summary>
 
 1. Download the Anaconda individual data science toolkit from the link provided below by clicking the DOWNLOAD button. We need python version 3.6 for MOTHe to run therefore we recommend downloading Anaconda version 5.2.0 which supports python 3.6. So, even if you have already an existing version other than 5.2, download anaconda 5.2.0 from this link
 
@@ -132,7 +132,7 @@ You can now proceed to run MOTHe GUI by following the instructions given on MOTH
 If you face any issues/warnings during installation, please check below section for known issues and their solutions-
 
 <details>
-<summary> ## FAQs/Troubleshooting </summary>
+<summary> FAQs/TROUBLESHOOTING </summary>
 
 1. Warning during `$ pip install -r requirement.txt`
 
