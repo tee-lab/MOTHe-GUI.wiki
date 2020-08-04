@@ -1,5 +1,9 @@
 Welcome to the MOTHe-GUI wiki!
-Download/clone this repository (MOTHe-GUI) to your computer before proceeding with the installations.
+Download/clone this repository (MOTHe-GUI) to your computer before proceeding with the installations. See the below screenshot.
+On the main page of this repository, there is green colored button "code", press this button and then click "download zip". Once downloaded unzip this folder.
+
+**screenshot**
+
 
 Please follow the below steps (for your respective operating system) to install anaconda and set-up the environment before running MOTHe.
 
@@ -130,5 +134,16 @@ In above command "mothe" is the name of the virtual environment, you can keep an
 
 You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
 You can now proceed to run MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
+
+
+If you face any issues/warnings during installation, please check below section for known issues and their solutions-
+
+## FAQs/Troubleshooting
+
+1. Warning during `$ pip install -r requirement.txt`
+
+**screenshot**
+
+Soln: This warning can be ignored as long as this step completes succesfully.
 
 
