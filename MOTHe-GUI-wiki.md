@@ -9,6 +9,8 @@ On the main page of this repository, there is green colored button "code", press
 Please follow the below steps (for your respective operating system) to install anaconda and set-up the environment before running MOTHe.
 You can check the FAQ section at the end of this page for known issues and warnings during the installation procedure.
 
+Some familiarity with command line is recommended.
+
 # INSTALLATIONS AND PREREQUISITES
 
 <details>
