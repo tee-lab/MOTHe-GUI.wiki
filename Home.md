@@ -1,6 +1,9 @@
 Welcome to the MOTHe-GUI wiki!
+
 #CONTENT
-[Anaconda installation for linux (Debian based distros)](# INSTALLATIONS AND PREREQUISITES)
+
+[Anaconda installation for linux (Debian based distros)](# installations and prerequisites)
+
 Download/clone this repository (MOTHe-GUI) to your computer before proceeding with the installations. See the below screenshot.
 On the main page of this repository, there is green colored button "code", press this button and then click "download zip". Once downloaded unzip this folder.
 
