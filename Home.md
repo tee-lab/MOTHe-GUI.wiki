@@ -89,28 +89,17 @@ Choose the "Register anaconda3 as my default python".
 
 5. Click the install button and finish the installation.
 
-6. Run the anaconda shell from Start menu and type below command
-
-`$ conda config --set auto_update_conda false`
-
 Now run the below steps in the conda shell to create anaconda environment
 
 ### Setting up the environment (Windows/Mac)
 
-1. Open the anaconda shell if not done already. Install python3.6 if it does not exist in the anaconda environment. 
-You can check the python version by running- 
- 
-`$ python --version`
-   
-We need python 3.6 to run the MOTHe app, so if your current version is any other version (eg. >3.6 or < 3.6), execute the following command to install python 3.6
-
-`$ conda install python=3.6`
-
-2. Create a virtual environment in anaconda with python3.6. Execute the following command in the terminal
+1. Create a virtual environment in anaconda with python3.6. Execute the following command in the terminal
 
 `$ conda create -n mothe python=3.6 anaconda`
 
 In above command "mothe" is the name of the virtual environment, you can keep any name of your choice for the virtual environment.
+
+** Don't upgrade the anaconda version before you have created this virtual environment **
 
 3. Activate the virtual environment. If the name of the virtual environment is 'mothe', Execute the following command in the terminal. Replace 'mothe' with the name of your environment if it is different.
 
