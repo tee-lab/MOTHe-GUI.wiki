@@ -10,7 +10,8 @@ Please follow the below steps (for your respective operating system) to install 
 
 # INSTALLATIONS AND PREREQUISITES
 
-## INSTALLING ANACONDA FOR LINUX (DEBIAN DISTRIBUTIONS)
+<details>
+<summary>## INSTALLING ANACONDA FOR LINUX (DEBIAN DISTRIBUTIONS)</summary>
 
 1. Execute the following command in the terminal
 
@@ -71,7 +72,7 @@ In above command "mothe" is the name of the virtual environment, you can keep an
 You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
 You can now proceed to run MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
 
-
+</details>
 
 ## INSTALLING ANACONDA FOR WINDOWS/MAC
 
