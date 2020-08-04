@@ -146,9 +146,9 @@ If there is still an error while installing python 3.6, then follow these steps:
 
 `$ conda activate venv`
 
-`$ conda install python=3.6'
+`$ conda install python=3.6`
 
-`$ conda create -n mothe python=3.6 anaconda'
+`$ conda create -n mothe python=3.6 anaconda`
 
 and then continue with the next steps.
 
