@@ -1,4 +1,4 @@
-Welcome to the MOTHe-GUI wiki!
+
 
 Download/clone this repository (MOTHe-GUI) to your computer before proceeding with the installations. See the below screenshot.
 On the main page of this repository, there is green colored button "code", press this button and then click "download zip". Once downloaded unzip this folder.
