@@ -141,11 +141,26 @@ If you face any issues/warnings during installation, please check below section 
 
 1. Warning during `$ pip install -r requirement.txt`
 
-**screenshot**
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/pip_install_requirement.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/scipy_tf_error.png">
+<br>
+
 
 Soln: This warning can be ignored as long as this step completes succesfully.
 
 2. Problem with `$ conda create -n mothe python=3.6 anaconda`
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/tf_conda_error.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/python3.6_error.png">
+<br>
 
 If you are not able to create a virtual env with python 3.6, try installing python 3.6 with this command-
 `$ conda install python=3.6`
@@ -160,7 +175,7 @@ If there is still an error while installing python 3.6, then follow these steps:
 
 `$ conda create -n mothe python=3.6 anaconda`
 
-and then continue with the next steps.
+and then continue with the next steps. Also make sure that you install the anaconda version 5.2.0 in case you do not already have an anaconda setup. Anaconda 5.2.0 supports a stock python 3.6 setup which helps you install required packages with ease and work with MOTHe.
 
 
 </details>
