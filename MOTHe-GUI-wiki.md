@@ -26,15 +26,41 @@ Some familiarity with command line is recommended.
 
 *__https://www.anaconda.com/products/individual#linux__*
 
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/downloaded.png">
+<br>
+
 3. Execute the following command in the terminal to install the python3 anaconda distribution (replace filename with the file you downloaded)
 
 `$ bash ~/Downloads/Anaconda3-2020.02-Linux-x86_64.sh`
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/bash_run.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/confirm_bash.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/successful_install.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/check_install.png">
+<br>
+
+
 
 4. Press positive responses for all options(Eg: Yes/OK)
 
 5. Exit the terminal. Open a new terminal and execute the following command
 
 `$ source .bashrc`
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/source_bash.png">
+<br>
 
 Now follow the below steps to set-up the environment-
 
@@ -49,26 +75,83 @@ We need python 3.6 to run the MOTHe app, so if your current version is any other
 
 `$ conda install python=3.6`
 
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/conda_install_python.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/typr_y_for_3.6.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/post_3.6_install.png">
+<br>
+
+
 2. Create a virtual environment in anaconda with python3.6. Execute the following command in the terminal
 
 `$ conda create -n mothe python=3.6 anaconda`
 In above command "mothe" is the name of the virtual environment, you can keep any name of your choice for the virtual environment.
 
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/create_env.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/confirm_env_install.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/post_env_install.png">
+<br>
+
 3. Activate the virtual environment. If the name of the virtual environment is 'mothe', Execute the following command in the terminal. Replace 'mothe' with the name of your environment if it is different.
 
 `$ conda activate mothe`
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/activate_mothe.png">
+<br>
 
 4. Install the tkinter graphical module by executing the following command
 
 `$  conda install -c anaconda tk `
 
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/install_tk.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/confirm_tk.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/post_tk_install.png">
+<br>
+
 5. Install the pip package manager from the conda repository by executing the following command
 
 `$  conda install -c anaconda pip `
 
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/conda_install_pip.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/confirm_pip.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/post_pip_install.png">
+<br>
+
 6. Now move to MOTHe-GUI repository
 
 `$ cd <path to MOTHe-GUI repo>`
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/installation_guide/cd_dir.png">
+<br>
 
 7. Use the *requirement.txt* file to install all the modules required by MOTHe
 
