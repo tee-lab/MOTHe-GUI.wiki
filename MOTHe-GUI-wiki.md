@@ -74,6 +74,14 @@ In above command "mothe" is the name of the virtual environment, you can keep an
 
 `$ pip install -r requirement.txt`
 
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/pip_install_requirement.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/scipy_tf_error.png">
+<br>
+
 You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
 You can now proceed to run MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
 
@@ -129,6 +137,14 @@ __Don't upgrade the anaconda version before you have created this virtual enviro
 
 `$ pip install -r requirement.txt`
 
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/pip_install_requirement.png">
+<br>
+
+<br>
+<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/scipy_tf_error.png">
+<br>
+
 You might get a few warnings regarding sci-py and TensorFlow versions, as long as the installation completes successfully you can ignore these warnings.
 You can now proceed to run MOTHe GUI by following the instructions given on MOTHe-GUI main [page](https://github.com/tee-lab/MOTHe-GUI).
 
@@ -140,10 +156,6 @@ If you face any issues/warnings during installation, please check below section 
 <summary> FAQs/TROUBLESHOOTING </summary>
 
 1. Warning during `$ pip install -r requirement.txt`
-
-<br>
-<img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/pip_install_requirement.png">
-<br>
 
 <br>
 <img height="350" src="https://github.com/tee-lab/MOTHe-GUI/blob/master/gui_screenshots/scipy_tf_error.png">
